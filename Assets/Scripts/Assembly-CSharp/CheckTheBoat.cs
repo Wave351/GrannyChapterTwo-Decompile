@@ -1,0 +1,52 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Runtime.CompilerServices;
+using UnityEngine;
+using UnityEngine.UI;
+
+public partial class CheckTheBoat : MonoBehaviour
+{
+	public Image blackScreenTexture;
+	public GameObject Granny;
+	public GameObject GrannySkin;
+	public GameObject GrannyBone;
+	public GameObject Granpa;
+	public GameObject GranpaSkin;
+	public GameObject GranpaBone;
+	public GameObject player;
+	public GameObject playerStop;
+	public MonoBehaviour playerStopscript;
+	public GameObject swipe;
+	public GameObject footstepScriptHolder;
+	public GameObject joystick;
+	public GameObject crouchButton;
+	public Image removeBar;
+	public GameObject trapButton;
+	public GameObject trapBar;
+	public GameObject dooropener;
+	public GameObject seeHolder;
+	public GameObject soundHolder;
+	public float fadeBlackSpeed;
+	public bool plankorBort;
+	public bool hangLockBort;
+	public bool electricityBort;
+	public bool burBort;
+	public bool handtagOK;
+	public GameObject CantopenDoorYetText;
+	public GameObject gameController;
+	public float counter;
+	public float ELtimer;
+	public bool startTimer;
+	public GameObject extraLock;
+	public GameObject extraLockHard;
+	public GameObject extraLockExtreme;
+	public bool extraLockOK;
+	public bool extraLockPlaced;
+	public bool easyDiff;
+	public bool normalDiff;
+	public bool hardDiff;
+	public bool extremeDiff;
+	public bool practiceDiff;
+}

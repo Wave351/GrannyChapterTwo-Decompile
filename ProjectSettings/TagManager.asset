@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - granny
+  - resetfloor
+  - gameController
+  - noiseobject
+  - innerdoorClosed
+  - innerdoorOpen
+  - innerdoorLocked
+  - golv
+  - matta
+  - SecCam1
+  - cambutton
+  - lockerdooropen
+  - lockerdoorclosed
+  - cabinetdooropen
+  - cabinetdoorclosed
+  - gardedooropen
+  - gardedoorclosed
+  - kitchendoorOpen
+  - kitchendoorclosed
+  - beartrap
+  - BearTrapActivated
+  - stegeTrigger
+  - ladder
+  - microdoor
+  - noLadder
+  - drawerclosed
+  - draweropen
+  - concrete
+  - sparkplug
+  - pianolucka
+  - doorLock
+  - placedoorlock
+  - playerLockedDoor
+  - avbitare
+  - tortyrspak
+  - cabinLopen
+  - cabinLclose
+  - cabinRopen
+  - cabinRclose
+  - crowbar
+  - safekey
+  - padlockkey
+  - handle
+  - boatkey
+  - gascan
+  - shotgun
+  - ammo
+  - granpa
+  - granpasoffa
+  - doorburwheel
+  - objectresetfloor
+  - spikes
+  - bedPlayer
+  - woodlock
+  - vas
+  - golvVind
+  - kabel
+  - Fire
+  - shootbutton
+  - chain
+  - planka
+  - padlock
+  - doorhandleplace
+  - LeaveHouse
+  - boatratt
+  - boatrattplace
+  - tasergun
+  - taserarrow
+  - window
+  - camchange
+  - handwheelplace
+  - handwheelspinn
+  - noiseobjectgranpa
+  - safedoor
+  - padlockkloak
+  - kloaklocker
+  - kloakspak
+  - sparkplugplace
+  - gasolineplace
+  - weaponkey
+  - weaponlockerdoor
+  - diary
+  - securitykey
+  - securitydoorLocked
+  - klocklucka
+  - badrumsskop
+  - balkong
+  - weapon
+  - wrench
+  - screw
+  - specialkey
+  - specialkeyhole
+  - walls
+  - Baby
+  - meat
+  - backyardclock
+  - plate
+  - screwBY
+  - piano
+  - radio
+  - tavlabit1
+  - tavlabit3
+  - ducttape
+  - glassfuse
+  - tavlabit2
+  - helicopterkey
+  - pictureholder
+  - pricktavla2
+  - pricktavla3
+  - vinddoorbom
+  - glassfuseholder
+  - newammo
+  - pricktavla1
+  - helimanual
+  - fixrotor
+  - gasolineplaceHeli
+  - vinddoorblocked
+  - outsideTak
+  - litenbom
+  - handgranat
+  - granatbox
+  - flashlight
+  - nostand
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - PostProcessing
+  - Player
+  - GrannyParent
+  - Grandpa
+  - Ground
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default

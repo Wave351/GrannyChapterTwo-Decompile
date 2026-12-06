@@ -1,0 +1,13 @@
+# Unity generated
+/Library/
+/Temp/
+/Logs/
+/obj/
+/UserSettings/
+/Captures/
+/Assets/Screenshots/
+/Assets/Screenshots.meta
+*.csproj
+*.sln
+# Textures, meshes, audio, cubemaps and sprites are committed: without them the project opens with
+# missing textures, invisible map pieces and wrong lighting.
